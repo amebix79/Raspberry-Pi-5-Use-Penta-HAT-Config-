@@ -1,0 +1,5 @@
+#settings off wifi + bt + pici_ex on v3
+dtparam=pciex1
+dtparam=pciex1_gen=3
+dtoverlay=disable-wifi
+dtoverlay=disable-bt
